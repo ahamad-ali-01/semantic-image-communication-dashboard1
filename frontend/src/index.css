@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap");
+
+:root {
+  --bg: #0d1321;
+  --bg-grid: #121a2c;
+  --panel: #141c30;
+  --panel-alt: #1b2540;
+  --border: #263349;
+  --border-bright: #35476b;
+  --text-primary: #eaf0fa;
+  --text-muted: #8b96ac;
+  --accent-amber: #f5a623;
+  --accent-amber-dim: #7a5619;
+  --accent-cyan: #4fd1e8;
+  --accent-cyan-dim: #245e6b;
+  --accent-green: #4ade80;
+  --accent-red: #f2545b;
+  --radius: 10px;
+  --mono: "JetBrains Mono", "SF Mono", monospace;
+  --display: "Space Grotesk", "Inter", sans-serif;
+  --body: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  background-image: linear-gradient(var(--bg-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px);
+  background-size: 42px 42px;
+  color: var(--text-primary);
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent-cyan);
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--accent-amber-dim);
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-bright);
+  border-radius: 6px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
